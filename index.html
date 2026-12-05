@@ -23,12 +23,12 @@
     <style>
         :root {
             --rj-bg: #F3F5FA;
-            --rj-top-grad: #E5ECF8;
+            --rj-top-grad: #E4EBF8;
             --rj-surface: #FFFFFF;
             --rj-surface-soft: #E9EEF8;
-            --rj-pill-btn: #E1E7F5;
+            --rj-pill-btn: #DFE6F5;
             --rj-navy: #142266;
-            --rj-royal: #1F35B8;
+            --rj-royal: #1D2AE5;
             --rj-blue-vivid: #1C34E6;
             --rj-text: #151936;
             --rj-muted: #768099;
@@ -53,7 +53,6 @@
             background-color: var(--rj-bg);
             color: var(--rj-text);
             overflow-x: hidden;
-            overscroll-behavior-y: none;
         }
 
         body {
@@ -96,18 +95,22 @@
             font-variant-numeric: tabular-nums;
         }
 
+        /* شاشات قابلة للتمرير بحرية كاملة */
         .screen {
             display: none;
+            width: 100%;
             flex: 1 1 auto;
             flex-direction: column;
             min-height: 0;
             overflow-y: auto;
+            overflow-x: hidden;
             -webkit-overflow-scrolling: touch;
-            padding-bottom: 92px;
+            touch-action: pan-y;
+            padding-bottom: 112px;
             scrollbar-width: none;
         }
         .screen::-webkit-scrollbar { display: none; }
-        .screen.active { display: flex; }
+        .screen.active { display: block; }
 
         /* --- الترويسة العلوية والقصص --- */
         .home-top {
@@ -137,7 +140,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--rj-blue-vivid);
+            color: var(--rj-royal);
             pointer-events: none;
         }
 
@@ -295,7 +298,7 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 7px;
             cursor: pointer;
             padding: 4px 10px;
             border-radius: 12px;
@@ -303,8 +306,8 @@
         .hero-amount-wrap:active { background-color: rgba(20, 34, 102, 0.06); }
 
         .sar-svg-hero {
-            width: 22px;
-            height: 24px;
+            width: 24px;
+            height: 25px;
             color: var(--rj-navy);
             flex-shrink: 0;
         }
@@ -431,8 +434,8 @@
         .acc-bal-editable:active { background-color: var(--rj-surface-soft); }
 
         .sar-svg-small {
-            width: 14px;
-            height: 15px;
+            width: 15px;
+            height: 16px;
             color: var(--rj-navy);
             flex-shrink: 0;
         }
@@ -622,7 +625,7 @@
         }
 
         .page-body {
-            padding: 16px;
+            padding: 16px 16px 24px;
             display: flex;
             flex-direction: column;
             gap: 14px;
@@ -856,12 +859,12 @@
                         </div>
                     </div>
 
-                    <!-- الشعار الهندسي في منتصف الترويسة -->
+                    <!-- علامة الراجحي الثلاثية المتشابكة في منتصف الترويسة -->
                     <div class="center-brand-mark" aria-hidden="true">
-                        <svg width="26" height="26" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="13" y="4" width="10" height="10" rx="2.5"></rect>
-                            <rect x="6" y="16" width="10" height="10" rx="2.5"></rect>
-                            <rect x="20" y="16" width="10" height="10" rx="2.5"></rect>
+                        <svg width="28" height="28" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M50 12 C62 12 70 19 70 30 L70 50 C70 57 65 62 58 62 L42 62 C35 62 30 57 30 50 L30 30 C30 19 38 12 50 12 Z"></path>
+                            <path d="M18 46 C28 40 40 44 45 53 L55 70 C59 76 57 84 51 88 L37 96 C31 99 23 97 19 91 L10 74 C5 65 8 52 18 46 Z"></path>
+                            <path d="M82 46 C72 40 60 44 55 53 L45 70 C41 76 43 84 49 88 L63 96 C69 99 77 97 81 91 L90 74 C95 65 92 52 82 46 Z"></path>
                         </svg>
                     </div>
 
@@ -888,7 +891,7 @@
                     </div>
                 </div>
 
-                <!-- شريط القصص الدائرية بنفس ترتيب الصورة -->
+                <!-- شريط القصص الدائرية -->
                 <div class="stories-row">
                     <div class="story-item" onclick="showToast('الأسبوع الأزرق')">
                         <div class="story-ring">
@@ -936,12 +939,12 @@
                 </div>
 
                 <div class="hero-amount-wrap" onclick="openEditModal('totalBalance')" title="اضغط لتعديل الرصيد الإجمالي">
-                    <svg class="sar-svg-hero" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="ريال">
-                        <path d="M14 4V19"></path>
-                        <path d="M14 7.5C14 5.2 11.8 4 9.5 4C7.2 4 5.5 5.4 5.5 7.4C5.5 9.6 7.8 10.6 10.5 11.2"></path>
-                        <path d="M14 12.5C16.5 12.5 18.5 11 18.5 8.8"></path>
-                        <line x1="4" y1="14.2" x2="20" y2="12.4"></line>
-                        <line x1="4" y1="17.4" x2="20" y2="15.6"></line>
+                    <!-- رمز الريال السعودي المتقاطع المزدوج -->
+                    <svg class="sar-svg-hero" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-label="ريال">
+                        <path d="M11 4V23"></path>
+                        <path d="M11 5.5C15.5 5.5 18.5 7.8 18.5 11.2C18.5 14.4 15.8 16.4 11 16.4"></path>
+                        <line x1="5" y1="13" x2="23" y2="9.5"></line>
+                        <line x1="5" y1="17.5" x2="23" y2="14"></line>
                     </svg>
                     <span class="hero-amount-main" id="heroIntPart">687</span>
                     <span class="hero-amount-dec" id="heroDecPart">.14</span>
@@ -981,16 +984,14 @@
             </div>
 
             <div class="accounts-grid">
-                <!-- في RTL العنصر الأول يظهر على اليمين (الحساب الجاري) -->
                 <div class="acc-box">
                     <div>
                         <div class="acc-bal-editable" onclick="openEditModal('currentBalance')" title="اضغط لتعديل رصيد الحساب الجاري">
-                            <svg class="sar-svg-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-label="ريال">
-                                <path d="M14 4V19"></path>
-                                <path d="M14 7.5C14 5.2 11.8 4 9.5 4C7.2 4 5.5 5.4 5.5 7.4C5.5 9.6 7.8 10.6 10.5 11.2"></path>
-                                <path d="M14 12.5C16.5 12.5 18.5 11 18.5 8.8"></path>
-                                <line x1="4" y1="14.2" x2="20" y2="12.4"></line>
-                                <line x1="4" y1="17.4" x2="20" y2="15.6"></line>
+                            <svg class="sar-svg-small" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-label="ريال">
+                                <path d="M11 4V23"></path>
+                                <path d="M11 5.5C15.5 5.5 18.5 7.8 18.5 11.2C18.5 14.4 15.8 16.4 11 16.4"></path>
+                                <line x1="5" y1="13" x2="23" y2="9.5"></line>
+                                <line x1="5" y1="17.5" x2="23" y2="14"></line>
                             </svg>
                             <span class="acc-bal-val" id="displayCurrentBalance">186.91</span>
                         </div>
@@ -1004,7 +1005,6 @@
                     </button>
                 </div>
 
-                <!-- في RTL العنصر الثاني يظهر على اليسار (المصرفية المفتوحة) -->
                 <div class="acc-box">
                     <div class="open-bank-top">
                         <span>المصرفية المفتوحة</span>
@@ -1264,7 +1264,7 @@
             "90": "بنك دبي الإسلامي"
         };
 
-        const STORAGE_KEY = "alrajhi_app_state_v4";
+        const STORAGE_KEY = "alrajhi_app_state_v5";
 
         let state = {
             totalBalance: 687.14,
@@ -1339,7 +1339,10 @@
         }
 
         function openScreen(screenId) {
-            document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+            document.querySelectorAll(".screen").forEach(s => {
+                s.classList.remove("active");
+                s.scrollTop = 0;
+            });
             document.getElementById(screenId).classList.add("active");
 
             document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
@@ -1597,6 +1600,7 @@
             document.getElementById("failModal").classList.remove("active");
         }
 
+        // توليد أيقونة التطبيق المطابقة لعلامة الراجحي الثلاثية الزرقاء
         (function setupPWAAndIcon() {
             try {
                 const canvas = document.createElement("canvas");
@@ -1608,21 +1612,32 @@
                 ctx.fillRect(0, 0, 512, 512);
 
                 ctx.strokeStyle = "#1D2AE5";
-                ctx.lineWidth = 34;
+                ctx.lineWidth = 36;
                 ctx.lineJoin = "round";
                 ctx.lineCap = "round";
 
+                // الحلقة العلوية
                 ctx.beginPath();
-                ctx.roundRect(176, 78, 160, 150, 36);
+                ctx.roundRect(184, 72, 144, 156, 48);
                 ctx.stroke();
 
+                // الحلقة السفلية اليمنى
+                ctx.save();
+                ctx.translate(332, 326);
+                ctx.rotate(2.0944);
                 ctx.beginPath();
-                ctx.roundRect(72, 245, 160, 150, 36);
+                ctx.roundRect(-72, -78, 144, 156, 48);
                 ctx.stroke();
+                ctx.restore();
 
+                // الحلقة السفلية اليسرى
+                ctx.save();
+                ctx.translate(180, 326);
+                ctx.rotate(-2.0944);
                 ctx.beginPath();
-                ctx.roundRect(280, 245, 160, 150, 36);
+                ctx.roundRect(-72, -78, 144, 156, 48);
                 ctx.stroke();
+                ctx.restore();
 
                 const iconDataUrl = canvas.toDataURL("image/png");
                 const appleIcon = document.getElementById("ios-app-icon");
