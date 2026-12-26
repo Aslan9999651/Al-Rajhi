@@ -15,10 +15,10 @@
     <link rel="apple-touch-icon" id="ios-app-icon" href="">
     <link rel="manifest" id="pwa-manifest" href="">
 
-    <!-- خطوط التطبيق والإيصال الرسمي المطابقة -->
+    <!-- خطوط التطبيق وخطوط الإيصال الرسمي المطابقة 100% -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- مكتبات توليد ومشاركة PDF عالية الدقة -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
@@ -43,8 +43,8 @@
             --rj-red-soft: #FEE4E2;
             --font-ar: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, "SF Pro Arabic", sans-serif;
             --font-num: 'Inter', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
-            --font-rc-ar: 'Cairo', 'Tajawal', 'IBM Plex Sans Arabic', sans-serif;
-            --font-rc-en: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-rc-ar: 'Almarai', 'IBM Plex Sans Arabic', sans-serif;
+            --font-rc-en: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
         }
 
         * {
@@ -753,27 +753,27 @@
         }
 
         .page-title {
-            font-size: 16px;
+            font-size: 15.5px;
             font-weight: 700;
             color: var(--rj-navy);
         }
 
-        /* أزرار التبديل الدائرية (1 و 2) في أعلى صفحة التحويل */
+        /* أزرار التبديل الدائرية (1 | 2 | 3) في أعلى الصفحات */
         .mode-switcher-circles {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
         }
 
         .mode-circle-btn {
-            width: 30px;
-            height: 30px;
+            width: 29px;
+            height: 29px;
             border-radius: 50%;
             border: 1.5px solid #D5DDF0;
             background-color: var(--rj-pill-bg);
             color: var(--rj-royal);
             font-family: var(--font-num);
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 700;
             display: inline-flex;
             align-items: center;
@@ -793,7 +793,7 @@
             color: var(--rj-royal);
             border: none;
             border-radius: 10px;
-            padding: 7px 13px;
+            padding: 7px 12px;
             font-size: 12.5px;
             font-weight: 600;
             cursor: pointer;
@@ -806,12 +806,12 @@
             gap: 14px;
         }
 
-        .transfer-mode-panel {
+        .mode-panel {
             display: none;
             flex-direction: column;
             gap: 14px;
         }
-        .transfer-mode-panel.active { display: flex; }
+        .mode-panel.active { display: flex; }
 
         .card-box {
             background-color: #FFFFFF;
@@ -848,7 +848,7 @@
             background-color: #FFFFFF;
         }
         .field-textarea {
-            min-height: 82px;
+            min-height: 86px;
             resize: vertical;
             font-weight: 500;
             line-height: 1.55;
@@ -960,6 +960,41 @@
             text-align: center;
         }
 
+        .confirm-summary-box {
+            background-color: #F6F8FC;
+            border: 1px solid #E9EEF7;
+            border-radius: 15px;
+            padding: 13px 15px;
+            margin-bottom: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+        .confirm-summary-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 13px;
+            border-bottom: 1px solid #ECEFF6;
+            padding-bottom: 7px;
+        }
+        .confirm-summary-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .confirm-summary-key {
+            color: var(--rj-text-sub);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .confirm-summary-val {
+            color: var(--rj-navy);
+            font-weight: 700;
+            text-align: left;
+            word-break: break-all;
+        }
+
         .stepper-bar {
             display: grid;
             grid-template-columns: 1fr auto 1fr;
@@ -985,8 +1020,8 @@
         }
 
         .error-icon-circle {
-            width: 56px;
-            height: 56px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
             background-color: var(--rj-red-soft);
             color: var(--rj-red);
@@ -1003,7 +1038,7 @@
             font-size: 13.5px;
             font-weight: 500;
             color: var(--rj-text);
-            line-height: 1.7;
+            line-height: 1.75;
             text-align: center;
             margin: 10px 0 14px;
             white-space: pre-line;
@@ -1022,8 +1057,80 @@
             margin-bottom: 14px;
         }
 
+        .profit-pill-line {
+            text-align: center;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--rj-royal);
+            background-color: var(--rj-pill-bg);
+            border-radius: 10px;
+            padding: 7px 12px;
+            margin-bottom: 12px;
+        }
+
         /* =====================================================================
-           إيصال مصرف الراجحي الرسمي بمقاس A4 ثابت (595×842) مطابق 100% للـ PDF
+           شاشة «جاري التنفيذ...» المطابقة لنظام تطبيق مصرف الراجحي
+           ===================================================================== */
+        .rj-loader-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(17, 24, 52, 0.42);
+            backdrop-filter: blur(2.5px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 300;
+            padding: 20px;
+        }
+        .rj-loader-overlay.active {
+            display: flex;
+        }
+        .rj-loader-card {
+            background-color: #FFFFFF;
+            border-radius: 22px;
+            padding: 24px 30px 22px;
+            min-width: 176px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 14px;
+            box-shadow: 0 20px 50px rgba(15, 23, 52, 0.22);
+        }
+        .rj-spinner-wrap {
+            position: relative;
+            width: 58px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .rj-spinner-ring {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 3.2px solid #E7ECF9;
+            border-top-color: #1E37E8;
+            border-right-color: #1E37E8;
+            animation: rjSpin 0.78s linear infinite;
+        }
+        .rj-spinner-logo {
+            color: #1E1BFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .rj-loader-text {
+            font-size: 14px;
+            font-weight: 700;
+            color: #18203A;
+            letter-spacing: -0.1px;
+        }
+        @keyframes rjSpin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* =====================================================================
+           إيصال مصرف الراجحي الرسمي بمقاس A4 ثابت (595×842) مطابق 100%
            ===================================================================== */
         .receipt-overlay {
             position: fixed;
@@ -1055,7 +1162,6 @@
             align-items: flex-start;
         }
 
-        /* حاوية التحجيم التلقائي لعرض ورقة A4 كاملة بدون التفاف أسطر */
         .receipt-scale-stage {
             position: relative;
             width: 100%;
@@ -1068,8 +1174,8 @@
             width: 595px;
             height: 842px;
             background-color: #FFFFFF;
-            color: #262933;
-            padding: 54px 56px 26px 56px;
+            color: #363B46;
+            padding: 56px 64px 24px 64px;
             box-shadow: 0 10px 34px rgba(15, 23, 42, 0.12);
             position: relative;
             flex-shrink: 0;
@@ -1087,7 +1193,7 @@
             font-variant-numeric: tabular-nums;
         }
 
-        /* 1. الترويسة */
+        /* 1. الترويسة المطابقة تماماً */
         .rc-header {
             display: flex;
             justify-content: space-between;
@@ -1101,18 +1207,18 @@
             padding-top: 2px;
         }
         .rc-title-ar {
-            font-size: 27px;
+            font-size: 27.5px;
             font-weight: 700;
-            color: #222530;
-            line-height: 1.25;
+            color: #2E323C;
+            line-height: 1.2;
             letter-spacing: -0.2px;
         }
         .rc-title-en {
             font-family: var(--font-rc-en) !important;
-            font-size: 25px;
+            font-size: 24.5px;
             font-weight: 700;
-            color: #222530;
-            margin-top: 9px;
+            color: #2E323C;
+            margin-top: 10px;
             letter-spacing: -0.3px;
             line-height: 1.15;
         }
@@ -1120,7 +1226,7 @@
         .rc-brand-block {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 11px;
             direction: rtl;
             padding-top: 4px;
         }
@@ -1129,46 +1235,47 @@
             flex-direction: column;
             align-items: center;
             line-height: 1.15;
-            color: #1B1E72;
+            color: #1C2398;
         }
         .rc-brand-ar {
-            font-size: 16.5px;
+            font-size: 16px;
             font-weight: 700;
             white-space: nowrap;
-            letter-spacing: -0.1px;
+            color: #1C2398;
         }
         .rc-brand-en {
             font-family: var(--font-rc-en) !important;
-            font-size: 17px;
+            font-size: 16.5px;
             font-weight: 700;
-            letter-spacing: -0.3px;
+            letter-spacing: -0.25px;
             margin-top: 3px;
             white-space: nowrap;
+            color: #1C2398;
         }
 
-        /* 2. صف التاريخ ونوع المستفيد (سطر واحد ثابت بلا انكسار) */
+        /* 2. صف التاريخ ونوع المستفيد */
         .rc-meta-row {
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
             direction: rtl;
-            margin-bottom: 42px;
-            min-height: 48px;
+            margin-bottom: 38px;
+            min-height: 46px;
         }
         .rc-date-col {
             text-align: right;
         }
         .rc-date-label {
-            font-size: 15px;
+            font-size: 14.5px;
             font-weight: 700;
-            color: #232733;
+            color: #2E323C;
             white-space: nowrap;
         }
         .rc-date-val {
             font-family: var(--font-rc-en) !important;
-            font-size: 15px;
-            font-weight: 500;
-            color: #363B48;
+            font-size: 14.5px;
+            font-weight: 400;
+            color: #464B57;
             direction: ltr;
             display: inline-block;
             margin-top: 6px;
@@ -1178,17 +1285,17 @@
             text-align: left;
         }
         .rc-beneficiary-type {
-            font-size: 14.5px;
-            font-weight: 500;
-            color: #2E3340;
+            font-size: 14px;
+            font-weight: 400;
+            color: #3E434F;
             white-space: nowrap;
             line-height: 1.4;
         }
         .rc-ref-line {
             font-family: var(--font-rc-en) !important;
-            font-size: 14px;
-            font-weight: 500;
-            color: #363B48;
+            font-size: 13.5px;
+            font-weight: 400;
+            color: #464B57;
             direction: ltr;
             margin-top: 5px;
             white-space: nowrap;
@@ -1201,46 +1308,46 @@
             justify-content: space-between;
             align-items: center;
             direction: rtl;
-            font-size: 15px;
-            font-weight: 500;
-            color: #2E3340;
-            margin-bottom: 28px;
+            font-size: 14.5px;
+            font-weight: 400;
+            color: #3E434F;
+            margin-bottom: 24px;
         }
 
         /* 4. صفوف تفاصيل التحويل الأربعة */
         .rc-rows {
             display: flex;
             flex-direction: column;
-            gap: 28px;
-            margin-bottom: 72px;
+            gap: 24px;
+            margin-bottom: 66px;
         }
 
         .rc-row {
             display: grid;
-            grid-template-columns: 92px 1fr 92px;
+            grid-template-columns: 88px 1fr 88px;
             align-items: center;
             direction: rtl;
         }
         .rc-label-ar {
-            font-size: 15.5px;
+            font-size: 14.5px;
             font-weight: 700;
-            color: #222632;
+            color: #2E323C;
             text-align: right;
             white-space: nowrap;
         }
         .rc-value-center {
-            font-size: 15px;
-            font-weight: 500;
-            color: #323746;
+            font-size: 14.5px;
+            font-weight: 400;
+            color: #444955;
             text-align: center;
-            line-height: 1.85;
+            line-height: 1.75;
             word-break: break-word;
         }
         .rc-label-en {
             font-family: var(--font-rc-en) !important;
-            font-size: 15px;
+            font-size: 14.5px;
             font-weight: 700;
-            color: #222632;
+            color: #2E323C;
             text-align: left;
             white-space: nowrap;
         }
@@ -1251,33 +1358,33 @@
             justify-content: space-between;
             align-items: flex-start;
             direction: rtl;
-            padding: 0 4px;
+            padding: 0 2px;
         }
 
         .rc-contact-col {
-            width: 215px;
+            width: 210px;
             text-align: center;
-            padding-top: 12px;
+            padding-top: 10px;
         }
         .rc-website {
             font-family: var(--font-rc-en) !important;
-            font-size: 16.5px;
-            font-weight: 500;
-            color: #2E3340;
+            font-size: 16px;
+            font-weight: 400;
+            color: #3E434F;
             letter-spacing: -0.1px;
         }
         .rc-phone {
             font-family: var(--font-rc-en) !important;
             font-size: 27px;
             font-weight: 400;
-            color: #222632;
-            letter-spacing: 0.6px;
-            margin-top: 5px;
+            color: #333741;
+            letter-spacing: 0.5px;
+            margin-top: 4px;
             direction: ltr;
             line-height: 1.2;
         }
         .rc-social-row {
-            margin-top: 12px;
+            margin-top: 11px;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -1285,37 +1392,37 @@
         }
 
         .rc-qr-col {
-            width: 238px;
+            width: 232px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 14px;
+            gap: 13px;
         }
         .rc-qr-top {
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 24px;
+            gap: 22px;
             direction: rtl;
         }
         .rc-app-badge {
-            width: 76px;
-            height: 76px;
-            background-color: #FCFDFF;
-            border: 1px solid #F0F3FA;
-            border-radius: 14px;
-            box-shadow: 0 3px 12px rgba(24, 31, 117, 0.06);
+            width: 72px;
+            height: 72px;
+            background-color: #FDFEFF;
+            border: 1px solid #F2F4FA;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(24, 31, 117, 0.055);
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 5px;
         }
         .rc-app-badge span {
             font-family: var(--font-rc-en) !important;
-            font-size: 9.5px;
+            font-size: 9px;
             font-weight: 700;
-            color: #182078;
+            color: #1C2398;
             white-space: nowrap;
             letter-spacing: -0.1px;
         }
@@ -1324,18 +1431,18 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 7px;
+            gap: 6px;
             direction: ltr;
         }
         .rc-store-pill {
             background-color: #090B10;
             color: #FFFFFF;
-            border-radius: 4.5px;
-            height: 22px;
-            padding: 0 7px;
+            border-radius: 4px;
+            height: 21px;
+            padding: 0 6.5px;
             display: inline-flex;
             align-items: center;
-            gap: 4px;
+            gap: 3.5px;
             white-space: nowrap;
         }
         .rc-store-txt {
@@ -1346,26 +1453,25 @@
         }
         .rc-store-sub {
             font-family: var(--font-rc-en) !important;
-            font-size: 4.5px;
-            font-weight: 500;
+            font-size: 4.3px;
+            font-weight: 400;
             opacity: 0.85;
-            letter-spacing: 0.1px;
         }
         .rc-store-main {
             font-family: var(--font-rc-en) !important;
-            font-size: 8px;
+            font-size: 7.8px;
             font-weight: 700;
             letter-spacing: -0.1px;
         }
 
-        /* رقم الصفحة في أسفل اليسار تماماً كما في الإيصال الأصلي */
+        /* رقم الصفحة في أسفل اليسار مع نفس الفراغ الأبيض السفلي */
         .rc-page-num {
             position: absolute;
-            bottom: 18px;
-            left: 26px;
-            font-size: 13px;
-            font-weight: 500;
-            color: #A2A8B6;
+            bottom: 16px;
+            left: 22px;
+            font-size: 12.5px;
+            font-weight: 400;
+            color: #A0A6B4;
         }
 
         /* شريط أزرار مشاركة وتحميل PDF */
@@ -1429,7 +1535,7 @@
             border-radius: 999px;
             font-size: 12.5px;
             font-weight: 600;
-            z-index: 250;
+            z-index: 350;
             opacity: 0;
             pointer-events: none;
             transition: opacity 0.2s;
@@ -1462,6 +1568,19 @@
     </svg>
 
     <div class="toast-msg" id="toastMsg">تم الحفظ</div>
+
+    <!-- شاشة «جاري التنفيذ...» المطابقة لتطبيق الراجحي -->
+    <div class="rj-loader-overlay" id="rjLoaderOverlay" aria-live="polite">
+        <div class="rj-loader-card">
+            <div class="rj-spinner-wrap">
+                <div class="rj-spinner-ring"></div>
+                <div class="rj-spinner-logo">
+                    <svg width="26" height="26"><use href="#rajhi-mark"></use></svg>
+                </div>
+            </div>
+            <div class="rj-loader-text" id="rjLoaderText">جاري التنفيذ...</div>
+        </div>
+    </div>
 
     <div class="app-shell" id="appShell">
 
@@ -1690,83 +1809,157 @@
             </div>
         </section>
 
-        <!-- ================= 2. صفحة المدفوعات ================= -->
+        <!-- ================= 2. صفحة المدفوعات (وضع 1 الأصلي + وضع 2 المتصل بالتحويلات 3) ================= -->
         <section class="screen inner-screen" id="paymentsScreen">
             <div class="page-topbar">
-                <span class="page-title">المدفوعات وإعداد التحويل</span>
+                <span class="page-title">المدفوعات</span>
+
+                <!-- دائرتا التبديل في المدفوعات (1 الأصلي | 2 متصل بالتحويلات رقم 3) -->
+                <div class="mode-switcher-circles">
+                    <button type="button" class="mode-circle-btn active" id="payModeBtn1" onclick="switchPaymentsMode(1)" title="إعدادات التحويل (1)">1</button>
+                    <button type="button" class="mode-circle-btn" id="payModeBtn2" onclick="switchPaymentsMode(2)" title="إعدادات الأرباح والرسالة المتصلة بالتحويل (3)">2</button>
+                </div>
+
                 <button class="back-btn" onclick="openScreen('homeScreen')">الرئيسية</button>
             </div>
 
             <div class="page-body">
-                <div class="saved-badge" id="savedConfigBanner">
-                    البيانات المحفوظة حالياً تظهر تلقائياً في زر «التحويل» وعند فشل السحب.
-                </div>
 
-                <div class="card-box">
-                    <div class="field-wrap">
-                        <label class="field-label">اختر نوع البنك (يدعم جميع البنوك)</label>
-                        <select class="field-select" id="payBankSelect" onchange="syncPayBankCustom()">
-                            <option value="مصرف الراجحي">مصرف الراجحي</option>
-                            <option value="البنك الأهلي السعودي (SNB)">البنك الأهلي السعودي (SNB)</option>
-                            <option value="بنك الرياض">بنك الرياض</option>
-                            <option value="بنك الإنماء">بنك الإنماء</option>
-                            <option value="البنك الأول - ساب (SAB)">البنك الأول - ساب (SAB)</option>
-                            <option value="البنك العربي الوطني (ANB)">البنك العربي الوطني (ANB)</option>
-                            <option value="بنك البلاد">بنك البلاد</option>
-                            <option value="بنك الجزيرة">بنك الجزيرة</option>
-                            <option value="البنك السعودي الفرنسي (BSF)">البنك السعودي الفرنسي (BSF)</option>
-                            <option value="البنك السعودي للاستثمار (SAIB)">البنك السعودي للاستثمار (SAIB)</option>
-                            <option value="بنك الخليج الدولي - السعودية (GIB)">بنك الخليج الدولي - السعودية (GIB)</option>
-                            <option value="بنك مسقط">بنك مسقط</option>
-                            <option value="بنك دبي الإسلامي">بنك دبي الإسلامي</option>
-                            <option value="بنك الكويت الوطني">بنك الكويت الوطني</option>
-                            <option value="بنك آخر (اكتب اسم البنك بالأسفل)">بنك آخر (اكتب اسم البنك بالأسفل)</option>
-                        </select>
+                <!-- ===== المدفوعات (1): النظام الأصلي المتصل بالتحويل (1) ===== -->
+                <div class="mode-panel active" id="paymentsMode1">
+                    <div class="saved-badge" id="savedConfigBanner">
+                        البيانات المحفوظة حالياً تظهر تلقائياً في التحويل (1) وعند فشل السحب.
                     </div>
 
-                    <div class="field-wrap">
-                        <label class="field-label">اسم البنك المخصص / الإضافي (لأي بنك آخر)</label>
-                        <input type="text" class="field-input" id="payCustomBankInput" placeholder="اكتب اسم أي بنك آخر إذا رغبت">
-                    </div>
+                    <div class="card-box">
+                        <div class="field-wrap">
+                            <label class="field-label">اختر نوع البنك (يدعم جميع البنوك)</label>
+                            <select class="field-select" id="payBankSelect" onchange="syncPayBankCustom()">
+                                <option value="مصرف الراجحي">مصرف الراجحي</option>
+                                <option value="البنك الأهلي السعودي (SNB)">البنك الأهلي السعودي (SNB)</option>
+                                <option value="بنك الرياض">بنك الرياض</option>
+                                <option value="بنك الإنماء">بنك الإنماء</option>
+                                <option value="البنك الأول - ساب (SAB)">البنك الأول - ساب (SAB)</option>
+                                <option value="البنك العربي الوطني (ANB)">البنك العربي الوطني (ANB)</option>
+                                <option value="بنك البلاد">بنك البلاد</option>
+                                <option value="بنك الجزيرة">بنك الجزيرة</option>
+                                <option value="البنك السعودي الفرنسي (BSF)">البنك السعودي الفرنسي (BSF)</option>
+                                <option value="البنك السعودي للاستثمار (SAIB)">البنك السعودي للاستثمار (SAIB)</option>
+                                <option value="بنك الخليج الدولي - السعودية (GIB)">بنك الخليج الدولي - السعودية (GIB)</option>
+                                <option value="بنك مسقط">بنك مسقط</option>
+                                <option value="بنك دبي الإسلامي">بنك دبي الإسلامي</option>
+                                <option value="بنك الكويت الوطني">بنك الكويت الوطني</option>
+                                <option value="بنك آخر (اكتب اسم البنك بالأسفل)">بنك آخر (اكتب اسم البنك بالأسفل)</option>
+                            </select>
+                        </div>
 
-                    <div class="field-wrap">
-                        <label class="field-label">مبلغ الرسوم (SAR)</label>
-                        <input type="text" inputmode="decimal" class="field-input ltr-field" id="payFeeInput" value="6050" placeholder="مثال: 6050">
-                    </div>
+                        <div class="field-wrap">
+                            <label class="field-label">اسم البنك المخصص / الإضافي (لأي بنك آخر)</label>
+                            <input type="text" class="field-input" id="payCustomBankInput" placeholder="اكتب اسم أي بنك آخر إذا رغبت">
+                        </div>
 
-                    <div class="field-wrap">
-                        <label class="field-label">الرسالة التي تريد ظهورها مع مبلغ الرسوم</label>
-                        <textarea class="field-textarea" id="payMessageInput" placeholder="اكتب الرسالة هنا... وإذا تركتها فارغة ستظهر الرسالة الافتراضية في السكربت"></textarea>
-                    </div>
+                        <div class="field-wrap">
+                            <label class="field-label">مبلغ الرسوم (SAR)</label>
+                            <input type="text" inputmode="decimal" class="field-input ltr-field" id="payFeeInput" value="6050" placeholder="مثال: 6050">
+                        </div>
 
-                    <div class="field-wrap">
-                        <label class="field-label">اسم الشخص المستفيد</label>
-                        <input type="text" class="field-input" id="payPersonNameInput" placeholder="أدخل اسم المستفيد الكامل">
-                    </div>
+                        <div class="field-wrap">
+                            <label class="field-label">الرسالة التي تريد ظهورها مع مبلغ الرسوم</label>
+                            <textarea class="field-textarea" id="payMessageInput" placeholder="اكتب الرسالة هنا... وإذا تركتها فارغة ستظهر الرسالة الافتراضية في السكربت"></textarea>
+                        </div>
 
-                    <div class="field-wrap">
-                        <label class="field-label">آيبان أو حساب الشخص</label>
-                        <div class="row-inline">
-                            <input type="text" class="field-input ltr-field" id="payPersonIbanInput" placeholder="SA... أو رقم الحساب">
-                            <button type="button" class="mini-action-btn" onclick="pasteToField('payPersonIbanInput')">لصق</button>
+                        <div class="field-wrap">
+                            <label class="field-label">اسم الشخص المستفيد</label>
+                            <input type="text" class="field-input" id="payPersonNameInput" placeholder="أدخل اسم المستفيد الكامل">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">آيبان أو حساب الشخص</label>
+                            <div class="row-inline">
+                                <input type="text" class="field-input ltr-field" id="payPersonIbanInput" placeholder="SA... أو رقم الحساب">
+                                <button type="button" class="mini-action-btn" onclick="pasteToField('payPersonIbanInput')">لصق</button>
+                            </div>
                         </div>
                     </div>
+
+                    <button type="button" class="btn-navy" onclick="savePaymentSettings(false)">حفظ البيانات</button>
+                    <button type="button" class="btn-soft" onclick="savePaymentSettings(true)">حفظ والانتقال إلى التحويل (1)</button>
                 </div>
 
-                <button type="button" class="btn-navy" onclick="savePaymentSettings(false)">حفظ البيانات</button>
-                <button type="button" class="btn-soft" onclick="savePaymentSettings(true)">حفظ والانتقال إلى التحويل</button>
+                <!-- ===== المدفوعات (2): المتصل مباشرة بصفحة التحويلات (3) ===== -->
+                <div class="mode-panel" id="paymentsMode2">
+                    <div class="saved-badge" id="savedConfigBanner2">
+                        الإعدادات هنا تطبق مباشرة على عملية التحويل في صفحة التحويلات رقم (3).
+                    </div>
+
+                    <div class="card-box">
+                        <div class="field-wrap">
+                            <label class="field-label">اسم الشخص المستفيد</label>
+                            <input type="text" class="field-input" id="pay2PersonNameInput" placeholder="أدخل اسم الشخص الكامل" oninput="updateSavedBanner2()">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">رقم حساب الشخص أو الآيبان (اختياري للتعبئة التلقائية)</label>
+                            <div class="row-inline">
+                                <input type="text" class="field-input ltr-field" id="pay2PersonIbanInput" placeholder="SA... أو رقم الحساب" oninput="handlePay2IbanDetect()">
+                                <button type="button" class="mini-action-btn" onclick="pasteToField('pay2PersonIbanInput', handlePay2IbanDetect)">لصق</button>
+                            </div>
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">نوع البنك</label>
+                            <select class="field-select" id="pay2BankSelect" onchange="togglePay2CustomBank()">
+                                <option value="مصرف الراجحي">مصرف الراجحي</option>
+                                <option value="البنك الأهلي السعودي (SNB)">البنك الأهلي السعودي (SNB)</option>
+                                <option value="بنك الرياض">بنك الرياض</option>
+                                <option value="بنك الإنماء">بنك الإنماء</option>
+                                <option value="البنك الأول - ساب (SAB)">البنك الأول - ساب (SAB)</option>
+                                <option value="البنك العربي الوطني (ANB)">البنك العربي الوطني (ANB)</option>
+                                <option value="بنك البلاد">بنك البلاد</option>
+                                <option value="بنك الجزيرة">بنك الجزيرة</option>
+                                <option value="البنك السعودي الفرنسي (BSF)">البنك السعودي الفرنسي (BSF)</option>
+                                <option value="البنك السعودي للاستثمار (SAIB)">البنك السعودي للاستثمار (SAIB)</option>
+                                <option value="بنك الخليج الدولي - السعودية (GIB)">بنك الخليج الدولي - السعودية (GIB)</option>
+                                <option value="بنك مسقط">بنك مسقط</option>
+                                <option value="بنك دبي الإسلامي">بنك دبي الإسلامي</option>
+                                <option value="بنك الكويت الوطني">بنك الكويت الوطني</option>
+                                <option value="أخرى">بنك آخر (كتابة يدوية)</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrap" id="pay2CustomBankWrap" style="display:none;">
+                            <label class="field-label">اسم البنك الآخر</label>
+                            <input type="text" class="field-input" id="pay2CustomBankInput" placeholder="اكتب اسم البنك">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">مبلغ أرباح الشخص (SAR)</label>
+                            <input type="text" inputmode="decimal" class="field-input ltr-field" id="pay2ProfitInput" placeholder="مثال: 25000" oninput="updateSavedBanner2()">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">الرسالة التي تريد ظهورها عند فشل التحويل في صفحة (3)</label>
+                            <textarea class="field-textarea" id="pay2MessageInput" placeholder="اكتب الرسالة التي تريد ظهورها للمستخدم في نافذة فشل التحويل..."></textarea>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-navy" onclick="savePaymentsMode2(false)">حفظ الإعدادات</button>
+                    <button type="button" class="btn-soft" onclick="savePaymentsMode2(true)">حفظ والانتقال إلى التحويلات (3)</button>
+                </div>
+
             </div>
         </section>
 
-        <!-- ================= 3. صفحة التحويل (نظام 1 الأصلي + نظام 2 الإيصال الرسمي) ================= -->
+        <!-- ================= 3. صفحة التحويل (1 الأصلي | 2 الإيصال | 3 متصل بالمدفوعات 2) ================= -->
         <section class="screen inner-screen" id="transferScreen">
             <div class="page-topbar">
                 <span class="page-title">التحويل</span>
 
-                <!-- دائرتا التبديل (1 الأصلي | 2 إيصال التحويل الرسمي) -->
+                <!-- دوائر التبديل (1 الأصلي | 2 الإيصال الرسمي | 3 المتصل بالمدفوعات 2) -->
                 <div class="mode-switcher-circles">
                     <button type="button" class="mode-circle-btn active" id="modeBtn1" onclick="switchTransferMode(1)" title="صفحة التحويل الأصلية">1</button>
                     <button type="button" class="mode-circle-btn" id="modeBtn2" onclick="switchTransferMode(2)" title="تحويل وإيصال الراجحي PDF">2</button>
+                    <button type="button" class="mode-circle-btn" id="modeBtn3" onclick="switchTransferMode(3)" title="تحويل متصل بصفحة المدفوعات 2">3</button>
                 </div>
 
                 <button class="back-btn" onclick="openScreen('homeScreen')">الرئيسية</button>
@@ -1775,7 +1968,7 @@
             <div class="page-body">
 
                 <!-- ===== وضع 1: صفحة التحويل الأصلية بكامل نظامها ===== -->
-                <div class="transfer-mode-panel active" id="transferMode1">
+                <div class="mode-panel active" id="transferMode1">
                     <div class="card-box">
                         <div class="field-wrap">
                             <label class="field-label">الصق آيبان الشخص (يتعرف على اسم البنك تلقائياً)</label>
@@ -1805,7 +1998,7 @@
                 </div>
 
                 <!-- ===== وضع 2: التحويل وإصدار إيصال الراجحي الرسمي 100% + PDF ===== -->
-                <div class="transfer-mode-panel" id="transferMode2">
+                <div class="mode-panel" id="transferMode2">
                     <div class="card-box">
                         <div class="field-wrap">
                             <label class="field-label">من: اسم المرسل (يُحفظ تلقائياً)</label>
@@ -1862,7 +2055,7 @@
 
                         <div class="field-wrap">
                             <label class="field-label">مبلغ التحويل (SAR)</label>
-                            <input type="number" step="any" class="field-input ltr-field" id="rcAmountInput" placeholder="مثال: 1800">
+                            <input type="number" step="any" class="field-input ltr-field" id="rcAmountInput" placeholder="مثال: 50254">
                         </div>
 
                         <div class="field-wrap">
@@ -1886,6 +2079,76 @@
                     </div>
 
                     <button type="button" class="btn-navy" onclick="generateTransferReceipt()">تحويل</button>
+                </div>
+
+                <!-- ===== وضع 3: صفحة التحويل الجديدة المتصلة بصفحة المدفوعات رقم (2) ===== -->
+                <div class="mode-panel" id="transferMode3">
+                    <div class="card-box">
+                        <div class="field-wrap">
+                            <label class="field-label">رقم حساب الشخص أو الآيبان</label>
+                            <div class="row-inline">
+                                <input type="text" class="field-input ltr-field" id="tr3IbanInput" placeholder="SA... أو رقم الحساب" oninput="handleMode3IbanDetect()">
+                                <button type="button" class="mini-action-btn" onclick="pasteMode3Iban()">لصق</button>
+                            </div>
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">اسم الشخص المستفيد</label>
+                            <input type="text" class="field-input" id="tr3PersonNameInput" placeholder="أدخل اسم المستفيد الكامل">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">نوع البنك</label>
+                            <select class="field-select" id="tr3BankSelect" onchange="toggleTr3CustomBank()">
+                                <option value="مصرف الراجحي">مصرف الراجحي</option>
+                                <option value="البنك الأهلي السعودي (SNB)">البنك الأهلي السعودي (SNB)</option>
+                                <option value="بنك الرياض">بنك الرياض</option>
+                                <option value="بنك الإنماء">بنك الإنماء</option>
+                                <option value="البنك الأول - ساب (SAB)">البنك الأول - ساب (SAB)</option>
+                                <option value="البنك العربي الوطني (ANB)">البنك العربي الوطني (ANB)</option>
+                                <option value="بنك البلاد">بنك البلاد</option>
+                                <option value="بنك الجزيرة">بنك الجزيرة</option>
+                                <option value="البنك السعودي الفرنسي (BSF)">البنك السعودي الفرنسي (BSF)</option>
+                                <option value="البنك السعودي للاستثمار (SAIB)">البنك السعودي للاستثمار (SAIB)</option>
+                                <option value="بنك الخليج الدولي - السعودية (GIB)">بنك الخليج الدولي - السعودية (GIB)</option>
+                                <option value="بنك مسقط">بنك مسقط</option>
+                                <option value="بنك دبي الإسلامي">بنك دبي الإسلامي</option>
+                                <option value="بنك الكويت الوطني">بنك الكويت الوطني</option>
+                                <option value="أخرى">بنك آخر (كتابة يدوية)</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrap" id="tr3CustomBankWrap" style="display:none;">
+                            <label class="field-label">اسم البنك الآخر</label>
+                            <input type="text" class="field-input" id="tr3CustomBankInput" placeholder="اكتب اسم البنك">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">مبلغ التحويل (SAR)</label>
+                            <input type="number" step="any" class="field-input ltr-field" id="tr3AmountInput" placeholder="0.00">
+                        </div>
+
+                        <div class="field-wrap">
+                            <label class="field-label">غرض الحوالة</label>
+                            <select class="field-select" id="tr3PurposeSelect" onchange="toggleTr3CustomPurpose()">
+                                <option value="حوالات شخصية">حوالات شخصية</option>
+                                <option value="أرباح وتداول">أرباح وتداول</option>
+                                <option value="مصاريف عائلية">مصاريف عائلية</option>
+                                <option value="مشتريات وتجارة">مشتريات وتجارة</option>
+                                <option value="سداد التزامات">سداد التزامات</option>
+                                <option value="إيجار وسكن">إيجار وسكن</option>
+                                <option value="ادخار واستثمار">ادخار واستثمار</option>
+                                <option value="أخرى">غرض آخر (كتابة يدوية)</option>
+                            </select>
+                        </div>
+
+                        <div class="field-wrap" id="tr3CustomPurposeWrap" style="display:none;">
+                            <label class="field-label">اكتب غرض الحوالة</label>
+                            <input type="text" class="field-input" id="tr3CustomPurposeInput" placeholder="اكتب غرض الحوالة">
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-navy" onclick="openTransfer3Confirm()">تحويل</button>
                 </div>
 
             </div>
@@ -1964,11 +2227,23 @@
         <div class="overlay" id="confirmModal">
             <div class="sheet">
                 <div class="sheet-title">تأكيد عملية السحب</div>
-                <div style="font-size:13.5px;line-height:2;color:var(--rj-text);margin-bottom:16px;background:#F6F8FC;padding:12px 14px;border-radius:14px;">
-                    <div><strong>المبلغ:</strong> <span id="confAmount" class="num-font">---</span> SAR</div>
-                    <div><strong>اسم البنك:</strong> <span id="confBank">---</span></div>
-                    <div><strong>اسم الشخص:</strong> <span id="confPerson">---</span></div>
-                    <div><strong>الآيبان:</strong> <span id="confIban" class="num-font">---</span></div>
+                <div class="confirm-summary-box">
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">المبلغ</span>
+                        <span class="confirm-summary-val num-font" dir="ltr"><span id="confAmount">---</span> SAR</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">اسم البنك</span>
+                        <span class="confirm-summary-val" id="confBank">---</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">اسم الشخص</span>
+                        <span class="confirm-summary-val" id="confPerson">---</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">الآيبان</span>
+                        <span class="confirm-summary-val num-font" dir="ltr" id="confIban">---</span>
+                    </div>
                 </div>
                 <div class="row-inline">
                     <button type="button" class="back-btn" style="flex:1;padding:12px;" onclick="closeConfirmModal()">إلغاء</button>
@@ -1997,6 +2272,60 @@
             </div>
         </div>
 
+        <!-- ================= نافذة تأكيد التحويل (الوضع 3 المتصل بالمدفوعات 2) ================= -->
+        <div class="overlay" id="confirmModal3">
+            <div class="sheet">
+                <div class="sheet-title">تأكيد تفاصيل التحويل</div>
+                <div class="confirm-summary-box">
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">اسم المستفيد</span>
+                        <span class="confirm-summary-val" id="conf3Person">---</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">الحساب / الآيبان</span>
+                        <span class="confirm-summary-val num-font" dir="ltr" id="conf3Iban">---</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">نوع البنك</span>
+                        <span class="confirm-summary-val" id="conf3Bank">---</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">مبلغ التحويل</span>
+                        <span class="confirm-summary-val num-font" dir="ltr"><span id="conf3Amount">---</span> SAR</span>
+                    </div>
+                    <div class="confirm-summary-row">
+                        <span class="confirm-summary-key">غرض الحوالة</span>
+                        <span class="confirm-summary-val" id="conf3Purpose">---</span>
+                    </div>
+                </div>
+                <div class="row-inline">
+                    <button type="button" class="back-btn" style="flex:1;padding:12px;" onclick="closeConfirmModal3()">إلغاء</button>
+                    <button type="button" class="btn-navy" style="flex:1.4;padding:12px;" onclick="executeTransfer3Fail()">تأكيد</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= نافذة فشل التحويل (الوضع 3 المتصل بالمدفوعات 2) ================= -->
+        <div class="overlay" id="failModal3">
+            <div class="sheet">
+                <div class="error-icon-circle">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="15" y1="9" x2="9" y2="15"></line>
+                        <line x1="9" y1="9" x2="15" y2="15"></line>
+                    </svg>
+                </div>
+                <div class="sheet-title" style="margin-bottom:4px;">فشل التحويل</div>
+                <div class="error-msg-box" id="fail3MessageText"></div>
+                <div class="profit-pill-line" id="fail3ProfitLine" style="display:none;"></div>
+                <div class="error-amount-line">
+                    <svg width="18" height="19"><use href="#sar-symbol"></use></svg>
+                    <span id="fail3AmountSar">0.00</span>
+                </div>
+                <button type="button" class="btn-navy" onclick="closeFailModal3()">موافق</button>
+            </div>
+        </div>
+
         <!-- ================= نافذة عرض إيصال التحويل الرسمي وتصدير PDF (الوضع 2) ================= -->
         <div class="receipt-overlay" id="receiptModal">
             <div class="receipt-topbar">
@@ -2017,8 +2346,8 @@
                             </div>
 
                             <div class="rc-brand-block">
-                                <svg width="62" height="62" viewBox="8 8 84 84" aria-hidden="true">
-                                    <path d="M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z" fill="none" stroke="#2222F6" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                                <svg width="64" height="64" viewBox="8 8 84 84" aria-hidden="true">
+                                    <path d="M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z" fill="none" stroke="#231FEF" stroke-width="6.7" stroke-linecap="round" stroke-linejoin="round"></path>
                                 </svg>
                                 <div class="rc-brand-text">
                                     <span class="rc-brand-ar">مصرف الراجحي</span>
@@ -2031,7 +2360,7 @@
                         <div class="rc-meta-row">
                             <div class="rc-date-col">
                                 <div class="rc-date-label">التاريخ <span class="rc-en">Date</span></div>
-                                <div class="rc-date-val" id="outRcDate">2026/12/27 - 12:07 AM</div>
+                                <div class="rc-date-val" id="outRcDate">2026/12/27 - 1:06 AM</div>
                             </div>
                             <div class="rc-beneficiary-col">
                                 <div class="rc-beneficiary-type" id="outRcBeneficiaryType">
@@ -2051,7 +2380,7 @@
                         <div class="rc-rows">
                             <div class="rc-row">
                                 <span class="rc-label-ar">المبلغ</span>
-                                <span class="rc-value-center rc-en" dir="ltr" id="outRcAmount">1800 SAR</span>
+                                <span class="rc-value-center rc-en" dir="ltr" id="outRcAmount">50254 SAR</span>
                                 <span class="rc-label-en">Amount</span>
                             </div>
 
@@ -2088,11 +2417,11 @@
                                 <div class="rc-phone">920 003 344</div>
                                 <div class="rc-social-row">
                                     <!-- واتساب -->
-                                    <svg width="21" height="21" viewBox="0 0 24 24" fill="#172A4D" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#1A2E52" aria-hidden="true">
                                         <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.77.46 3.49 1.34 5L2 22l5.15-1.35A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.79 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.07.12.07.72-.17 1.4z"/>
                                     </svg>
                                     <!-- تويتر -->
-                                    <svg width="21" height="21" viewBox="0 0 24 24" fill="#172A4D" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#1A2E52" aria-hidden="true">
                                         <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.52 8.52 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
                                     </svg>
                                 </div>
@@ -2102,17 +2431,17 @@
                                 <div class="rc-qr-top">
                                     <!-- بطاقة تطبيق الراجحي -->
                                     <div class="rc-app-badge">
-                                        <svg width="34" height="34" viewBox="8 8 84 84" aria-hidden="true">
-                                            <path d="M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z" fill="none" stroke="#2222F6" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <svg width="32" height="32" viewBox="8 8 84 84" aria-hidden="true">
+                                            <path d="M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z" fill="none" stroke="#231FEF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"></path>
                                         </svg>
                                         <span>AlRajhi Bank</span>
                                     </div>
 
                                     <!-- رمز QR عالي الكثافة بالكحلي الرسمي -->
-                                    <svg id="rcQrSvg" width="78" height="78" viewBox="0 0 29 29" fill="#171A6B" shape-rendering="crispEdges" aria-hidden="true"></svg>
+                                    <svg id="rcQrSvg" width="76" height="76" viewBox="0 0 29 29" fill="#1C1A7A" shape-rendering="crispEdges" aria-hidden="true"></svg>
                                 </div>
 
-                                <!-- متاجر التطبيقات الثلاثة المطابقة للنص الرسمي -->
+                                <!-- متاجر التطبيقات الثلاثة -->
                                 <div class="rc-stores-row">
                                     <span class="rc-store-pill">
                                         <svg width="9" height="11" viewBox="0 0 384 512" fill="#FFFFFF"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
@@ -2129,7 +2458,7 @@
                                             <polygon points="18,9.5 22,12 18,14.5 14,12" fill="#FFC400"/>
                                         </svg>
                                         <span class="rc-store-txt">
-                                            <span class="rc-store-main" style="font-size:8.5px;font-weight:500;">Google play</span>
+                                            <span class="rc-store-main" style="font-size:8.2px;font-weight:500;">Google play</span>
                                         </span>
                                     </span>
                                     <span class="rc-store-pill">
@@ -2183,6 +2512,9 @@
             "تم تعليق الحوالة مؤقتاً لأسباب أمنية.\n" +
             "يرجى سداد رسوم تنشيط وتحديث الحساب لاستكمال تحويل الدفعة تلقائياً. (وسيتم الاسترداد والمطالبة منكم من خلال البنك).";
 
+        const DEFAULT_MODE3_FAIL_MESSAGE =
+            "تعذر إتمام عملية التحويل في الوقت الحالي.\nيرجى مراجعة الشروط المطلوبة لاستكمال صرف الأرباح.";
+
         const IBAN_BANK_MAP = {
             "80": "مصرف الراجحي",
             "10": "البنك الأهلي السعودي (SNB)",
@@ -2199,7 +2531,7 @@
             "90": "بنك دبي الإسلامي"
         };
 
-        const STORAGE_KEY = "alrajhi_app_state_v10";
+        const STORAGE_KEY = "alrajhi_app_state_v11";
 
         let state = {
             totalBalance: 687.14,
@@ -2207,20 +2539,53 @@
             currentBalance: 186.91,
             currentAccountLabel: "جاري • 6459",
             hiddenBalances: false,
+            /* إعدادات المدفوعات (1) المرتبطة بالتحويل (1) */
             payBank: "مصرف الراجحي",
             payCustomBank: "",
             payFee: "6050",
             payMessage: "",
             payPersonName: "",
             payPersonIban: "",
+            /* إعدادات الإيصال (2) */
             rcSenderName: "نوره سعيد معجب الحنيفي الشهراني",
             rcSenderAcc: "SA9680000130608010411836",
-            rcMaskSender: true
+            rcMaskSender: true,
+            /* إعدادات المدفوعات (2) المرتبطة بالتحويل (3) */
+            pay2PersonName: "",
+            pay2PersonIban: "",
+            pay2Bank: "مصرف الراجحي",
+            pay2CustomBank: "",
+            pay2Profit: "",
+            pay2Message: ""
         };
 
         let editingField = null;
         let lastTransferAmountSar = "0.00";
+        let lastTransfer3AmountSar = "0.00";
         let activeTransferMode = 1;
+        let activePaymentsMode = 1;
+        let loaderTimer = null;
+
+        /* ================= محرك «جاري التنفيذ...» المطابق لتطبيق الراجحي ================= */
+        function showAlRajhiLoader(text = "جاري التنفيذ...") {
+            const overlay = document.getElementById("rjLoaderOverlay");
+            document.getElementById("rjLoaderText").innerText = text;
+            overlay.classList.add("active");
+        }
+
+        function hideAlRajhiLoader() {
+            document.getElementById("rjLoaderOverlay").classList.remove("active");
+        }
+
+        function runWithAlRajhiLoader(callback, durationMs = 850, text = "جاري التنفيذ...") {
+            if (loaderTimer) clearTimeout(loaderTimer);
+            showAlRajhiLoader(text);
+            loaderTimer = setTimeout(() => {
+                hideAlRajhiLoader();
+                loaderTimer = null;
+                if (typeof callback === "function") callback();
+            }, durationMs);
+        }
 
         function showToast(msg) {
             const el = document.getElementById("toastMsg");
@@ -2258,11 +2623,8 @@
             addFinder(0, 0);
             addFinder(n - 7, 0);
             addFinder(0, n - 7);
-
-            // Alignment pattern (20..24)
             parts.push(`<path d="M20 20h5v5h-5zM21 21v3h3v-3zM22 22h1v1h-1z" fill-rule="evenodd"/>`);
 
-            // Deterministic authentic-looking QR data matrix
             let seed = 91190126;
             const nextBit = () => {
                 seed = (seed * 1664525 + 1013904223) >>> 0;
@@ -2277,16 +2639,11 @@
                     const inAlign = x >= 20 && x <= 24 && y >= 20 && y <= 24;
                     if (inTL || inTR || inBL || inAlign) continue;
 
-                    // Timing patterns
                     if (x === 6 || y === 6) {
-                        if ((x + y) % 2 === 0) {
-                            parts.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`);
-                        }
+                        if ((x + y) % 2 === 0) parts.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`);
                         continue;
                     }
-                    if (nextBit()) {
-                        parts.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`);
-                    }
+                    if (nextBit()) parts.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`);
                 }
             }
             svg.innerHTML = parts.join("");
@@ -2344,40 +2701,263 @@
             renderHome();
         }
 
-        function openScreen(screenId) {
-            document.querySelectorAll(".screen").forEach(s => {
-                s.classList.remove("active");
-                s.scrollTop = 0;
+        function openScreen(screenId, skipLoader = false) {
+            const performSwitch = () => {
+                document.querySelectorAll(".screen").forEach(s => {
+                    s.classList.remove("active");
+                    s.scrollTop = 0;
+                });
+                document.getElementById(screenId).classList.add("active");
+
+                document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+                if (screenId === "homeScreen") {
+                    document.getElementById("navHome").classList.add("active");
+                    renderHome();
+                } else if (screenId === "transferScreen") {
+                    document.getElementById("navTransfer").classList.add("active");
+                    populateTransferFromSaved();
+                    populateMode2Defaults();
+                    populateTransfer3FromPayments2(false);
+                } else if (screenId === "paymentsScreen") {
+                    document.getElementById("navPayments").classList.add("active");
+                    populatePaymentsForm();
+                    populatePaymentsMode2Form();
+                }
+            };
+
+            if (skipLoader) {
+                performSwitch();
+            } else {
+                runWithAlRajhiLoader(performSwitch, 420);
+            }
+        }
+
+        /* ================= التبديل في صفحة المدفوعات (1 | 2) ================= */
+        function switchPaymentsMode(mode) {
+            if (activePaymentsMode === mode) return;
+            runWithAlRajhiLoader(() => {
+                activePaymentsMode = mode;
+                document.getElementById("payModeBtn1").classList.toggle("active", mode === 1);
+                document.getElementById("payModeBtn2").classList.toggle("active", mode === 2);
+                document.getElementById("paymentsMode1").classList.toggle("active", mode === 1);
+                document.getElementById("paymentsMode2").classList.toggle("active", mode === 2);
+                document.getElementById("paymentsScreen").scrollTop = 0;
+                if (mode === 1) populatePaymentsForm();
+                if (mode === 2) populatePaymentsMode2Form();
+            }, 380);
+        }
+
+        /* ================= التبديل في صفحة التحويل (1 | 2 | 3) ================= */
+        function switchTransferMode(mode, instant = false) {
+            const doSwitch = () => {
+                activeTransferMode = mode;
+                document.getElementById("modeBtn1").classList.toggle("active", mode === 1);
+                document.getElementById("modeBtn2").classList.toggle("active", mode === 2);
+                document.getElementById("modeBtn3").classList.toggle("active", mode === 3);
+                document.getElementById("transferMode1").classList.toggle("active", mode === 1);
+                document.getElementById("transferMode2").classList.toggle("active", mode === 2);
+                document.getElementById("transferMode3").classList.toggle("active", mode === 3);
+                document.getElementById("transferScreen").scrollTop = 0;
+                if (mode === 1) populateTransferFromSaved();
+                if (mode === 2) populateMode2Defaults();
+                if (mode === 3) populateTransfer3FromPayments2(false);
+            };
+            if (instant) {
+                doSwitch();
+            } else {
+                runWithAlRajhiLoader(doSwitch, 380);
+            }
+        }
+
+        /* ================= المدفوعات (2) المرتبطة بالتحويلات (3) ================= */
+        function togglePay2CustomBank() {
+            const val = document.getElementById("pay2BankSelect").value;
+            document.getElementById("pay2CustomBankWrap").style.display = (val === "أخرى") ? "block" : "none";
+            updateSavedBanner2();
+        }
+
+        function handlePay2IbanDetect() {
+            const ibanVal = document.getElementById("pay2PersonIbanInput").value;
+            const detected = detectBankFromIban(ibanVal);
+            if (detected) {
+                const sel = document.getElementById("pay2BankSelect");
+                if (Array.from(sel.options).some(o => o.value === detected)) {
+                    sel.value = detected;
+                    togglePay2CustomBank();
+                }
+            }
+        }
+
+        function updateSavedBanner2() {
+            const nameVal = document.getElementById("pay2PersonNameInput").value.trim() || "غير محدد";
+            const profitVal = document.getElementById("pay2ProfitInput").value.trim() || "0";
+            document.getElementById("savedConfigBanner2").innerText =
+                `متصل بالتحويلات (3): المستفيد (${nameVal}) • الأرباح (${profitVal} SAR)`;
+        }
+
+        function populatePaymentsMode2Form() {
+            document.getElementById("pay2PersonNameInput").value = state.pay2PersonName || "";
+            document.getElementById("pay2PersonIbanInput").value = state.pay2PersonIban || "";
+            document.getElementById("pay2BankSelect").value = state.pay2Bank || "مصرف الراجحي";
+            document.getElementById("pay2CustomBankInput").value = state.pay2CustomBank || "";
+            document.getElementById("pay2ProfitInput").value = state.pay2Profit || "";
+            document.getElementById("pay2MessageInput").value = state.pay2Message || "";
+            togglePay2CustomBank();
+            updateSavedBanner2();
+        }
+
+        function savePaymentsMode2(goToTransfer3) {
+            runWithAlRajhiLoader(() => {
+                state.pay2PersonName = document.getElementById("pay2PersonNameInput").value.trim();
+                state.pay2PersonIban = document.getElementById("pay2PersonIbanInput").value.trim();
+                state.pay2Bank = document.getElementById("pay2BankSelect").value;
+                state.pay2CustomBank = document.getElementById("pay2CustomBankInput").value.trim();
+                state.pay2Profit = document.getElementById("pay2ProfitInput").value.trim();
+                state.pay2Message = document.getElementById("pay2MessageInput").value.trim();
+
+                saveState();
+                updateSavedBanner2();
+                populateTransfer3FromPayments2(true);
+                showToast("تم حفظ الإعدادات وتطبيقها في التحويلات (3)");
+
+                if (goToTransfer3) {
+                    openScreen("transferScreen", true);
+                    switchTransferMode(3, true);
+                }
+            }, 850);
+        }
+
+        /* ================= التحويلات (3) المتصلة بالمدفوعات (2) ================= */
+        function toggleTr3CustomBank() {
+            const val = document.getElementById("tr3BankSelect").value;
+            document.getElementById("tr3CustomBankWrap").style.display = (val === "أخرى") ? "block" : "none";
+        }
+
+        function toggleTr3CustomPurpose() {
+            const val = document.getElementById("tr3PurposeSelect").value;
+            document.getElementById("tr3CustomPurposeWrap").style.display = (val === "أخرى") ? "block" : "none";
+        }
+
+        function handleMode3IbanDetect() {
+            const ibanVal = document.getElementById("tr3IbanInput").value;
+            const detected = detectBankFromIban(ibanVal);
+            if (detected) {
+                const sel = document.getElementById("tr3BankSelect");
+                if (Array.from(sel.options).some(o => o.value === detected)) {
+                    sel.value = detected;
+                    toggleTr3CustomBank();
+                }
+            }
+        }
+
+        async function pasteMode3Iban() {
+            const el = document.getElementById("tr3IbanInput");
+            try {
+                if (navigator.clipboard && navigator.clipboard.readText) {
+                    const txt = await navigator.clipboard.readText();
+                    if (txt) {
+                        el.value = txt.trim();
+                        handleMode3IbanDetect();
+                        return;
+                    }
+                }
+            } catch (e) {}
+            el.focus();
+            showToast("الصق رقم الحساب أو الآيبان");
+        }
+
+        function populateTransfer3FromPayments2(forceOverwrite) {
+            const ibanEl = document.getElementById("tr3IbanInput");
+            const nameEl = document.getElementById("tr3PersonNameInput");
+            const bankEl = document.getElementById("tr3BankSelect");
+            const customBankEl = document.getElementById("tr3CustomBankInput");
+            const amountEl = document.getElementById("tr3AmountInput");
+
+            if (forceOverwrite || !ibanEl.value) {
+                if (state.pay2PersonIban) ibanEl.value = state.pay2PersonIban;
+            }
+            if (forceOverwrite || !nameEl.value) {
+                if (state.pay2PersonName) nameEl.value = state.pay2PersonName;
+            }
+            if (forceOverwrite || !amountEl.value) {
+                if (state.pay2Profit) amountEl.value = state.pay2Profit;
+            }
+            if (forceOverwrite && state.pay2Bank) {
+                bankEl.value = state.pay2Bank;
+                customBankEl.value = state.pay2CustomBank || "";
+                toggleTr3CustomBank();
+            }
+        }
+
+        function openTransfer3Confirm() {
+            const iban = document.getElementById("tr3IbanInput").value.trim();
+            const person = document.getElementById("tr3PersonNameInput").value.trim() || state.pay2PersonName;
+            const bankSel = document.getElementById("tr3BankSelect").value;
+            const customBank = document.getElementById("tr3CustomBankInput").value.trim();
+            const bank = (bankSel === "أخرى") ? (customBank || "بنك آخر") : bankSel;
+            const amountRaw = parseFloat(document.getElementById("tr3AmountInput").value);
+            const purposeSel = document.getElementById("tr3PurposeSelect").value;
+            const customPurpose = document.getElementById("tr3CustomPurposeInput").value.trim();
+            const purpose = (purposeSel === "أخرى") ? (customPurpose || "حوالات شخصية") : purposeSel;
+
+            if (!iban) {
+                showToast("يرجى إدخال رقم الحساب أو الآيبان");
+                return;
+            }
+            if (!person) {
+                showToast("يرجى إدخال اسم الشخص المستفيد");
+                return;
+            }
+            if (Number.isNaN(amountRaw) || amountRaw <= 0) {
+                showToast("يرجى إدخال مبلغ التحويل");
+                return;
+            }
+
+            lastTransfer3AmountSar = amountRaw.toLocaleString("en-US", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
             });
-            document.getElementById(screenId).classList.add("active");
 
-            document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
-            if (screenId === "homeScreen") {
-                document.getElementById("navHome").classList.add("active");
-                renderHome();
-            } else if (screenId === "transferScreen") {
-                document.getElementById("navTransfer").classList.add("active");
-                populateTransferFromSaved();
-                populateMode2Defaults();
-            } else if (screenId === "paymentsScreen") {
-                document.getElementById("navPayments").classList.add("active");
-                populatePaymentsForm();
-            }
+            runWithAlRajhiLoader(() => {
+                document.getElementById("conf3Person").innerText = person;
+                document.getElementById("conf3Iban").innerText = iban;
+                document.getElementById("conf3Bank").innerText = bank;
+                document.getElementById("conf3Amount").innerText = lastTransfer3AmountSar;
+                document.getElementById("conf3Purpose").innerText = purpose;
+                document.getElementById("confirmModal3").classList.add("active");
+            }, 850);
         }
 
-        /* ================= التبديل بين وضع 1 (الأصلي) ووضع 2 (الإيصال) ================= */
-        function switchTransferMode(mode) {
-            activeTransferMode = mode;
-            document.getElementById("modeBtn1").classList.toggle("active", mode === 1);
-            document.getElementById("modeBtn2").classList.toggle("active", mode === 2);
-            document.getElementById("transferMode1").classList.toggle("active", mode === 1);
-            document.getElementById("transferMode2").classList.toggle("active", mode === 2);
-            document.getElementById("transferScreen").scrollTop = 0;
-            if (mode === 2) {
-                populateMode2Defaults();
-            }
+        function closeConfirmModal3() {
+            document.getElementById("confirmModal3").classList.remove("active");
         }
 
+        function executeTransfer3Fail() {
+            closeConfirmModal3();
+            runWithAlRajhiLoader(() => {
+                const customMsg = (state.pay2Message || "").trim();
+                const profitVal = (state.pay2Profit || "").trim();
+
+                document.getElementById("fail3MessageText").innerText = customMsg || DEFAULT_MODE3_FAIL_MESSAGE;
+                document.getElementById("fail3AmountSar").innerText = lastTransfer3AmountSar;
+
+                const profitLine = document.getElementById("fail3ProfitLine");
+                if (profitVal) {
+                    profitLine.innerText = `مبلغ الأرباح المسجل: ${profitVal} SAR`;
+                    profitLine.style.display = "block";
+                } else {
+                    profitLine.style.display = "none";
+                }
+
+                document.getElementById("failModal3").classList.add("active");
+            }, 1100);
+        }
+
+        function closeFailModal3() {
+            document.getElementById("failModal3").classList.remove("active");
+        }
+
+        /* ================= الوضع 2: إيصال مصرف الراجحي الرسمي ================= */
         function populateMode2Defaults() {
             const sName = document.getElementById("rcSenderNameInput");
             const sAcc = document.getElementById("rcSenderAccInput");
@@ -2402,8 +2982,7 @@
             const detected = detectBankFromIban(ibanVal);
             if (detected) {
                 const sel = document.getElementById("rcBankSelect");
-                const optionExists = Array.from(sel.options).some(o => o.value === detected);
-                if (optionExists) {
+                if (Array.from(sel.options).some(o => o.value === detected)) {
                     sel.value = detected;
                     toggleRcCustomBank();
                 }
@@ -2487,33 +3066,35 @@
             state.rcMaskSender = maskSender;
             saveState();
 
-            const now = new Date();
-            const formattedAmount = Number.isInteger(amountNum)
-                ? String(amountNum)
-                : amountNum.toFixed(2);
+            runWithAlRajhiLoader(() => {
+                const now = new Date();
+                const formattedAmount = Number.isInteger(amountNum)
+                    ? String(amountNum)
+                    : amountNum.toFixed(2);
 
-            document.getElementById("outRcDate").innerText = formatDeviceDateTime(now);
-            document.getElementById("outRcAmount").innerText = `${formattedAmount} SAR`;
-            document.getElementById("outRcFromName").innerText = senderName;
-            document.getElementById("outRcFromAcc").innerText = maskSender ? maskSenderAccount(senderAccRaw) : senderAccRaw;
-            document.getElementById("outRcToName").innerText = toName || "مستفيد";
-            document.getElementById("outRcToAcc").innerText = toAcc;
-            document.getElementById("outRcPurpose").innerText = selectedPurpose;
+                document.getElementById("outRcDate").innerText = formatDeviceDateTime(now);
+                document.getElementById("outRcAmount").innerText = `${formattedAmount} SAR`;
+                document.getElementById("outRcFromName").innerText = senderName;
+                document.getElementById("outRcFromAcc").innerText = maskSender ? maskSenderAccount(senderAccRaw) : senderAccRaw;
+                document.getElementById("outRcToName").innerText = toName || "مستفيد";
+                document.getElementById("outRcToAcc").innerText = toAcc;
+                document.getElementById("outRcPurpose").innerText = selectedPurpose;
 
-            const benTypeEl = document.getElementById("outRcBeneficiaryType");
-            const refLineEl = document.getElementById("outRcRefLine");
+                const benTypeEl = document.getElementById("outRcBeneficiaryType");
+                const refLineEl = document.getElementById("outRcRefLine");
 
-            if (selectedBank === "مصرف الراجحي") {
-                benTypeEl.innerHTML = `لمستفيد مصرف الراجحي <span class="rc-en" dir="ltr">alrajhi bank beneficiary</span>`;
-                refLineEl.style.display = "none";
-            } else {
-                benTypeEl.textContent = "لمستفيد في بنك محلي";
-                refLineEl.textContent = `Ref. ${generateRefNumber(now)}`;
-                refLineEl.style.display = "block";
-            }
+                if (selectedBank === "مصرف الراجحي") {
+                    benTypeEl.innerHTML = `لمستفيد مصرف الراجحي <span class="rc-en" dir="ltr">alrajhi bank beneficiary</span>`;
+                    refLineEl.style.display = "none";
+                } else {
+                    benTypeEl.textContent = "لمستفيد في بنك محلي";
+                    refLineEl.textContent = `Ref. ${generateRefNumber(now)}`;
+                    refLineEl.style.display = "block";
+                }
 
-            document.getElementById("receiptModal").classList.add("active");
-            requestAnimationFrame(fitReceiptPreview);
+                document.getElementById("receiptModal").classList.add("active");
+                requestAnimationFrame(fitReceiptPreview);
+            }, 1050);
         }
 
         function closeReceiptModal() {
@@ -2526,10 +3107,12 @@
             const dlBtn = document.getElementById("btnDownloadPdf");
             shareBtn.disabled = true;
             dlBtn.disabled = true;
+            showAlRajhiLoader("جاري التنفيذ...");
 
             let offscreenHost = null;
             try {
                 if (typeof html2canvas === "undefined" || !window.jspdf || !window.jspdf.jsPDF) {
+                    hideAlRajhiLoader();
                     showToast("جاري فتح الطباعة لحفظ PDF...");
                     window.print();
                     return;
@@ -2539,7 +3122,6 @@
                     await document.fonts.ready;
                 }
 
-                // استنساخ الورقة بمقاسها الأصلي 595×842 بدون تصغير لضمان دقة PDF 100%
                 const original = document.getElementById("receiptCaptureArea");
                 const clone = original.cloneNode(true);
                 clone.id = "receiptExportClone";
@@ -2585,6 +3167,8 @@
                 const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}_${String(now.getHours()).padStart(2, "0")}${String(now.getMinutes()).padStart(2, "0")}`;
                 const fileName = `TransferReceipt_${stamp}.pdf`;
 
+                hideAlRajhiLoader();
+
                 if (isShare) {
                     const pdfBlob = pdf.output("blob");
                     const pdfFile = new File([pdfBlob], fileName, { type: "application/pdf" });
@@ -2605,6 +3189,7 @@
                     showToast("تم تحميل إيصال PDF بنجاح");
                 }
             } catch (err) {
+                hideAlRajhiLoader();
                 if (err && err.name !== "AbortError") {
                     showToast("تعذر التصدير؛ جرب خيار التحميل");
                 }
@@ -2612,6 +3197,7 @@
                 if (offscreenHost && offscreenHost.parentNode) {
                     offscreenHost.parentNode.removeChild(offscreenHost);
                 }
+                hideAlRajhiLoader();
                 shareBtn.disabled = false;
                 dlBtn.disabled = false;
             }
@@ -2673,25 +3259,28 @@
 
         function saveEditModal() {
             const rawVal = document.getElementById("editModalInput").value.trim();
-            if (editingField === "totalBalance") {
-                const n = parseFloat(rawVal.replace(/,/g, ""));
-                if (!Number.isNaN(n)) state.totalBalance = Math.max(0, n);
-            } else if (editingField === "currentBalance") {
-                const n = parseFloat(rawVal.replace(/,/g, ""));
-                if (!Number.isNaN(n)) state.currentBalance = Math.max(0, n);
-            } else if (editingField === "points") {
-                const n = parseInt(rawVal.replace(/,/g, ""), 10);
-                if (!Number.isNaN(n)) state.points = Math.max(0, n);
-            } else if (editingField === "currentAccount") {
-                if (rawVal) state.currentAccountLabel = rawVal;
-            }
-            saveState();
-            renderHome();
+            const targetField = editingField;
             closeEditModal();
-            showToast("تم التحديث");
+            runWithAlRajhiLoader(() => {
+                if (targetField === "totalBalance") {
+                    const n = parseFloat(rawVal.replace(/,/g, ""));
+                    if (!Number.isNaN(n)) state.totalBalance = Math.max(0, n);
+                } else if (targetField === "currentBalance") {
+                    const n = parseFloat(rawVal.replace(/,/g, ""));
+                    if (!Number.isNaN(n)) state.currentBalance = Math.max(0, n);
+                } else if (targetField === "points") {
+                    const n = parseInt(rawVal.replace(/,/g, ""), 10);
+                    if (!Number.isNaN(n)) state.points = Math.max(0, n);
+                } else if (targetField === "currentAccount") {
+                    if (rawVal) state.currentAccountLabel = rawVal;
+                }
+                saveState();
+                renderHome();
+                showToast("تم التحديث");
+            }, 550);
         }
 
-        /* ================= صفحة المدفوعات ================= */
+        /* ================= صفحة المدفوعات (1) الأصلية ================= */
         function populatePaymentsForm() {
             document.getElementById("payBankSelect").value = state.payBank || "مصرف الراجحي";
             document.getElementById("payCustomBankInput").value = state.payCustomBank || "";
@@ -2723,29 +3312,33 @@
         }
 
         function savePaymentSettings(goToTransfer) {
-            state.payBank = document.getElementById("payBankSelect").value;
-            state.payCustomBank = document.getElementById("payCustomBankInput").value.trim();
-            state.payFee = document.getElementById("payFeeInput").value.trim() || "6050";
-            state.payMessage = document.getElementById("payMessageInput").value.trim();
-            state.payPersonName = document.getElementById("payPersonNameInput").value.trim();
-            state.payPersonIban = document.getElementById("payPersonIbanInput").value.trim();
+            runWithAlRajhiLoader(() => {
+                state.payBank = document.getElementById("payBankSelect").value;
+                state.payCustomBank = document.getElementById("payCustomBankInput").value.trim();
+                state.payFee = document.getElementById("payFeeInput").value.trim() || "6050";
+                state.payMessage = document.getElementById("payMessageInput").value.trim();
+                state.payPersonName = document.getElementById("payPersonNameInput").value.trim();
+                state.payPersonIban = document.getElementById("payPersonIbanInput").value.trim();
 
-            saveState();
-            updateSavedBanner();
-            showToast("تم حفظ بيانات المدفوعات");
+                saveState();
+                updateSavedBanner();
+                showToast("تم حفظ بيانات المدفوعات");
 
-            if (goToTransfer) {
-                openScreen("transferScreen");
-            }
+                if (goToTransfer) {
+                    openScreen("transferScreen", true);
+                    switchTransferMode(1, true);
+                }
+            }, 800);
         }
 
-        async function pasteToField(fieldId) {
+        async function pasteToField(fieldId, onAfterPaste) {
             const el = document.getElementById(fieldId);
             try {
                 if (navigator.clipboard && navigator.clipboard.readText) {
                     const txt = await navigator.clipboard.readText();
                     if (txt) {
                         el.value = txt.trim();
+                        if (typeof onAfterPaste === "function") onAfterPaste();
                         return;
                     }
                 }
@@ -2831,12 +3424,13 @@
                 maximumFractionDigits: 2
             });
 
-            document.getElementById("confAmount").innerText = lastTransferAmountSar;
-            document.getElementById("confBank").innerText = bank;
-            document.getElementById("confPerson").innerText = person;
-            document.getElementById("confIban").innerText = iban;
-
-            document.getElementById("confirmModal").classList.add("active");
+            runWithAlRajhiLoader(() => {
+                document.getElementById("confAmount").innerText = lastTransferAmountSar;
+                document.getElementById("confBank").innerText = bank;
+                document.getElementById("confPerson").innerText = person;
+                document.getElementById("confIban").innerText = iban;
+                document.getElementById("confirmModal").classList.add("active");
+            }, 850);
         }
 
         function closeConfirmModal() {
@@ -2845,16 +3439,17 @@
 
         function executeFailedWithdraw() {
             closeConfirmModal();
+            runWithAlRajhiLoader(() => {
+                const customMsg = (state.payMessage || "").trim();
+                const feeText = (state.payFee || "6050").trim();
+                const finalMessage = customMsg
+                    ? `${customMsg}\nرسوم التحرير: ${feeText} SAR`
+                    : `${DEFAULT_FAIL_MESSAGE}\nرسوم التنشيط: ${feeText} SAR`;
 
-            const customMsg = (state.payMessage || "").trim();
-            const feeText = (state.payFee || "6050").trim();
-            const finalMessage = customMsg
-                ? `${customMsg}\nرسوم التحرير: ${feeText} SAR`
-                : `${DEFAULT_FAIL_MESSAGE}\nرسوم التنشيط: ${feeText} SAR`;
-
-            document.getElementById("failMessageText").innerText = finalMessage;
-            document.getElementById("failAmountSar").innerText = lastTransferAmountSar;
-            document.getElementById("failModal").classList.add("active");
+                document.getElementById("failMessageText").innerText = finalMessage;
+                document.getElementById("failAmountSar").innerText = lastTransferAmountSar;
+                document.getElementById("failModal").classList.add("active");
+            }, 1050);
         }
 
         function closeFailModal() {
@@ -2922,7 +3517,9 @@
         loadState();
         renderHome();
         populatePaymentsForm();
+        populatePaymentsMode2Form();
         populateMode2Defaults();
+        populateTransfer3FromPayments2(false);
     </script>
 </body>
 </html>
