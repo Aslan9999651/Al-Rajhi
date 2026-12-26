@@ -27,7 +27,7 @@
             --rj-pill-bg: #EDF2FC;
             --rj-surface: #FFFFFF;
             --rj-surface-soft: #EEF2FA;
-            --rj-brand-blue: #221BFF;
+            --rj-brand-blue: #1E1BFF;
             --rj-royal: #1E37E8;
             --rj-royal-dark: #152BC0;
             --rj-navy: #141B34;
@@ -597,7 +597,7 @@
         /* --- قسم البطاقات السفلي المطابق للصورة --- */
         .cards-showcase {
             position: relative;
-            height: 92px;
+            height: 102px;
             margin: 0;
             overflow: hidden;
             display: flex;
@@ -608,10 +608,10 @@
 
         .peek-card-right {
             position: absolute;
-            right: -36px;
-            bottom: -14px;
+            right: -34px;
+            bottom: -10px;
             width: 96px;
-            height: 86px;
+            height: 88px;
             border-radius: 14px;
             background: linear-gradient(135deg, #E53935 0%, #B71C1C 100%);
             transform: rotate(-16deg);
@@ -621,9 +621,9 @@
         .peek-card-left {
             position: absolute;
             left: -22px;
-            bottom: -12px;
+            bottom: -8px;
             width: 88px;
-            height: 86px;
+            height: 88px;
             border-radius: 14px;
             background: linear-gradient(135deg, #00D2FF 0%, #0A5BF5 100%);
             box-shadow: 0 6px 18px rgba(10, 91, 245, 0.25);
@@ -643,16 +643,16 @@
 
         .visa-fan-group {
             position: relative;
-            width: 246px;
-            height: 88px;
+            width: 248px;
+            height: 96px;
             display: flex;
             justify-content: center;
         }
 
         .fan-card {
             position: absolute;
-            width: 114px;
-            height: 76px;
+            width: 116px;
+            height: 78px;
             border-radius: 10px;
             padding: 9px 11px;
             color: #FFFFFF;
@@ -663,21 +663,21 @@
         }
         .fan-card-1 {
             left: 10px;
-            bottom: -8px;
+            bottom: 0;
             background: linear-gradient(140deg, #1E2330 0%, #373E4F 100%);
-            transform: rotate(-11deg);
+            transform: rotate(-10deg);
             z-index: 3;
         }
         .fan-card-2 {
             left: 68px;
-            bottom: -4px;
+            bottom: 4px;
             background: linear-gradient(140deg, #3A404D 0%, #636B7C 100%);
-            transform: rotate(-3deg);
+            transform: rotate(-2deg);
             z-index: 2;
         }
         .fan-card-3 {
             right: 10px;
-            bottom: -10px;
+            bottom: -4px;
             background: linear-gradient(140deg, #525968 0%, #7C8496 100%);
             transform: rotate(9deg);
             z-index: 1;
@@ -1000,16 +1000,12 @@
 </head>
 <body>
 
-    <!-- تعريفات SVG الموحدة (شعار الراجحي السداسي الثلاثي المطابق 100% + رمز الريال السعودي الجديد) -->
+    <!-- تعريفات SVG الموحدة (شعار الراجحي المطابق 100% + رمز الريال السعودي الرسمي) -->
     <svg style="display:none;" aria-hidden="true">
         <defs>
-            <!-- شعار مصرف الراجحي الهندسي السداسي المترابط المطابق للصورة -->
-            <symbol id="rajhi-mark" viewBox="0 0 100 100">
-                <g fill="none" stroke="currentColor" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M44.8 13 Q50 10 55.2 13 L64.72 18.5 Q69.92 21.5 69.92 27.5 L69.92 40 Q69.92 44.5 66.02 46.75 L61.26 49.5 L38.74 49.5 L33.98 46.75 Q30.08 44.5 30.08 40 L30.08 27.5 Q30.08 21.5 35.28 18.5 Z"></path>
-                    <path d="M44.8 13 Q50 10 55.2 13 L64.72 18.5 Q69.92 21.5 69.92 27.5 L69.92 40 Q69.92 44.5 66.02 46.75 L61.26 49.5 L38.74 49.5 L33.98 46.75 Q30.08 44.5 30.08 40 L30.08 27.5 Q30.08 21.5 35.28 18.5 Z" transform="rotate(120 50 56)"></path>
-                    <path d="M44.8 13 Q50 10 55.2 13 L64.72 18.5 Q69.92 21.5 69.92 27.5 L69.92 40 Q69.92 44.5 66.02 46.75 L61.26 49.5 L38.74 49.5 L33.98 46.75 Q30.08 44.5 30.08 40 L30.08 27.5 Q30.08 21.5 35.28 18.5 Z" transform="rotate(240 50 56)"></path>
-                </g>
+            <!-- شعار مصرف الراجحي الرسمي المطابق 100% (شريط متصل واحد بـ 12 زاوية دائرية وسداسي مركزي) -->
+            <symbol id="rajhi-mark" viewBox="8 8 84 84">
+                <path d="M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"></path>
             </symbol>
 
             <!-- رمز الريال السعودي الرسمي الجديد -->
@@ -1044,7 +1040,7 @@
 
                     <!-- الوسط: شعار الراجحي المطابق 100% -->
                     <div class="center-brand-mark" aria-hidden="true">
-                        <svg width="32" height="32"><use href="#rajhi-mark"></use></svg>
+                        <svg width="33" height="33"><use href="#rajhi-mark"></use></svg>
                     </div>
 
                     <!-- اليسار: البحث، الدعم، الإشعارات -->
@@ -1169,7 +1165,7 @@
             <div class="lite-banner-wrap">
                 <div class="lite-banner">
                     <div class="lite-logo" aria-hidden="true">
-                        <svg width="31" height="31"><use href="#rajhi-mark"></use></svg>
+                        <svg width="32" height="32"><use href="#rajhi-mark"></use></svg>
                     </div>
                     <div class="lite-content">
                         <div class="lite-title">بطاقة لايت</div>
@@ -1249,7 +1245,7 @@
                     </div>
                     <div class="fan-card fan-card-1">
                         <div style="display:flex;justify-content:space-between;align-items:center;">
-                            <svg width="17" height="17" style="color:rgba(255,255,255,0.8);"><use href="#rajhi-mark"></use></svg>
+                            <svg width="18" height="18" style="color:rgba(255,255,255,0.85);"><use href="#rajhi-mark"></use></svg>
                             <span class="fan-visa">VISA</span>
                         </div>
                         <span class="fan-sub">Infinite</span>
@@ -1493,7 +1489,7 @@
             "90": "بنك دبي الإسلامي"
         };
 
-        const STORAGE_KEY = "alrajhi_app_state_v7";
+        const STORAGE_KEY = "alrajhi_app_state_v8";
 
         let state = {
             totalBalance: 687.14,
@@ -1834,7 +1830,7 @@
             document.getElementById("failModal").classList.remove("active");
         }
 
-        // توليد أيقونة التطبيق بنفس مسار شعار الراجحي السداسي الثلاثي المطابق 100%
+        // توليد أيقونة تطبيق PWA بنفس المسار الرسمي المطابق 100% لشعار الراجحي
         (function setupPWAAndIcon() {
             try {
                 const canvas = document.createElement("canvas");
@@ -1845,25 +1841,30 @@
                 ctx.fillStyle = "#FFFFFF";
                 ctx.fillRect(0, 0, 512, 512);
 
-                const lobePath = new Path2D(
-                    "M44.8 13 Q50 10 55.2 13 L64.72 18.5 Q69.92 21.5 69.92 27.5 L69.92 40 Q69.92 44.5 66.02 46.75 L61.26 49.5 L38.74 49.5 L33.98 46.75 Q30.08 44.5 30.08 40 L30.08 27.5 Q30.08 21.5 35.28 18.5 Z"
+                const rajhiPath = new Path2D(
+                    "M 45.15 17.80 A 9.7 9.7 0 0 1 54.85 17.80 " +
+                    "L 62.47 22.20 A 9.7 9.7 0 0 1 67.32 30.60 " +
+                    "L 67.32 59.40 A 9.7 9.7 0 0 1 62.47 67.80 " +
+                    "L 37.53 82.20 A 9.7 9.7 0 0 1 27.83 82.20 " +
+                    "L 20.21 77.80 A 9.7 9.7 0 0 1 15.36 69.40 " +
+                    "L 15.36 60.60 A 9.7 9.7 0 0 1 20.21 52.20 " +
+                    "L 45.15 37.80 A 9.7 9.7 0 0 1 54.85 37.80 " +
+                    "L 79.79 52.20 A 9.7 9.7 0 0 1 84.64 60.60 " +
+                    "L 84.64 69.40 A 9.7 9.7 0 0 1 79.79 77.80 " +
+                    "L 72.17 82.20 A 9.7 9.7 0 0 1 62.47 82.20 " +
+                    "L 37.53 67.80 A 9.7 9.7 0 0 1 32.68 59.40 " +
+                    "L 32.68 30.60 A 9.7 9.7 0 0 1 37.53 22.20 Z"
                 );
 
-                ctx.strokeStyle = "#221BFF";
-                ctx.lineWidth = 7.8;
-                ctx.lineJoin = "round";
+                ctx.save();
+                ctx.translate(21, 21);
+                ctx.scale(4.7, 4.7);
+                ctx.strokeStyle = "#1E1BFF";
+                ctx.lineWidth = 6.5;
                 ctx.lineCap = "round";
-
-                [0, 120, 240].forEach(deg => {
-                    ctx.save();
-                    ctx.translate(46, 46);
-                    ctx.scale(4.2, 4.2);
-                    ctx.translate(50, 56);
-                    ctx.rotate((deg * Math.PI) / 180);
-                    ctx.translate(-50, -56);
-                    ctx.stroke(lobePath);
-                    ctx.restore();
-                });
+                ctx.lineJoin = "round";
+                ctx.stroke(rajhiPath);
+                ctx.restore();
 
                 const iconDataUrl = canvas.toDataURL("image/png");
                 const appleIcon = document.getElementById("ios-app-icon");
